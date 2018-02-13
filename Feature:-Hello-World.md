@@ -1,1 +1,0 @@
-The Hello World Class outputs "Hello World"
